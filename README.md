@@ -1,6 +1,6 @@
 # KD-Scripts - Pickpocket
 
-![Preview](https://cdn.discordapp.com/attachments/1374029346607726604/1375416216960897054/KD-Scripts.Pickpocket.jpg?ex=68319bac&is=68304a2c&hm=a92f084893f483fd9d4fcbd17bea7e3e8c597b345bbf8ca747f373097be02b99&)
+![Preview](https://cdn.discordapp.com/attachments/1374029346607726604/1375416216960897054/KD-Scripts.Pickpocket.jpg?ex=6835902c&is=68343eac&hm=67ed141aec91e48ebe5fc63657f3a69037c91039fbde9b4d38fb8a153ef2bda0&)
 
 ## Description
 An advanced pickpocket system that allows players to steal items from NPCs. The script features realistic animations, sound effects, and various NPC reactions.
