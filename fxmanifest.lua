@@ -1,8 +1,8 @@
 fx_version 'cerulean'
 game 'gta5'
 
-author 'KD-Scripts'
-name 'KD-Scripts - Pickpocket'
+author 'pe4ked-Scripts'
+name 'pe4ked-Scripts - Pickpocket'
 description 'Advanced pickpocket system'
 version '1.0.0'
 

@@ -44,10 +44,10 @@ local function isEnoughPoliceOnline()
     local policeCount = 0
     local countReceived = false
     
-    TriggerServerEvent('kds_pickpocket:server:checkPoliceCount')
+    TriggerServerEvent('pe4ked_pickpocket:server:checkPoliceCount')
     
-    RegisterNetEvent('kds_pickpocket:client:policeCountResult')
-    AddEventHandler('kds_pickpocket:client:policeCountResult', function(count)
+    RegisterNetEvent('pe4ked_pickpocket:client:policeCountResult')
+    AddEventHandler('pe4ked_pickpocket:client:policeCountResult', function(count)
         policeCount = count
         countReceived = true
     end)
@@ -147,12 +147,12 @@ local function startPickpocketing(ped)
     
     if Config.CheckForPolice then
         -- Using server callback instead of direct check
-        TriggerServerEvent('kds_pickpocket:server:checkPoliceCount')
+        TriggerServerEvent('pe4ked_pickpocket:server:checkPoliceCount')
         
         local policeCount = 0
         local countReceived = false
         
-        RegisterNetEvent('kds_pickpocket:client:policeCountResult', function(count)
+        RegisterNetEvent('pe4ked_pickpocket:client:policeCountResult', function(count)
             policeCount = count
             countReceived = true
         end)
@@ -183,7 +183,7 @@ local function startPickpocketing(ped)
     -- Start progress circle
     if lib.progressCircle(Config.Progress) then
         -- Progress completed successfully
-        TriggerServerEvent('kds_pickpocket:server:pickpocketSuccess')
+        TriggerServerEvent('pe4ked_pickpocket:server:pickpocketSuccess')
         
         -- Handle ped reaction
         handlePedReaction(ped)
@@ -204,7 +204,7 @@ end
 if Config.UseOxTarget then
     exports.ox_target:addGlobalPed({
         {
-            name = 'kds_pickpocket:pickpocket',
+            name = 'pe4ked_pickpocket:pickpocket',
             icon = 'fas fa-hand-holding-dollar',
             label = Config.TargetLabel,
             canInteract = function(entity, distance, coords, name)
@@ -228,7 +228,7 @@ AddEventHandler('onResourceStop', function(resourceName)
     if resourceName ~= GetCurrentResourceName() then return end
     
     if Config.UseOxTarget then
-        exports.ox_target:removeGlobalPed('kds_pickpocket:pickpocket')
+        exports.ox_target:removeGlobalPed('pe4ked_pickpocket:pickpocket')
     end
 end)
 

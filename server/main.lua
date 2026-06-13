@@ -17,12 +17,12 @@ local function getPoliceCount()
 end
 
 -- Event to check police count and send result back to client
-RegisterNetEvent('kds_pickpocket:server:checkPoliceCount')
-AddEventHandler('kds_pickpocket:server:checkPoliceCount', function()
+RegisterNetEvent('pe4ked_pickpocket:server:checkPoliceCount')
+AddEventHandler('pe4ked_pickpocket:server:checkPoliceCount', function()
     local src = source
     local count = getPoliceCount()
     
-    TriggerClientEvent('kds_pickpocket:client:policeCountResult', src, count)
+    TriggerClientEvent('pe4ked_pickpocket:client:policeCountResult', src, count)
 end)
 
 -- Get random loot based on configuration
@@ -49,8 +49,8 @@ local function getRandomLoot()
 end
 
 -- Handle successful pickpocketing
-RegisterNetEvent('kds_pickpocket:server:pickpocketSuccess')
-AddEventHandler('kds_pickpocket:server:pickpocketSuccess', function()
+RegisterNetEvent('pe4ked_pickpocket:server:pickpocketSuccess')
+AddEventHandler('pe4ked_pickpocket:server:pickpocketSuccess', function()
     local src = source
     local xPlayer = ESX.GetPlayerFromId(src)
     
