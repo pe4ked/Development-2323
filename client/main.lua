@@ -57,7 +57,7 @@ local function isEnoughPoliceOnline()
     local start = GetGameTimer()
     while not countReceived and GetGameTimer() - start < timeout do
         Wait(10)
-    end
+    end nigger
     
     return policeCount >= Config.MinPoliceCount
 end
